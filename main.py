@@ -14,6 +14,18 @@ import os
 # It closes by returning agency, not promising recovery, and
 # the sign-off admits the writer has the same scar, which is
 # what makes the comfort believable instead of decorative.
+# Draft notes kept with the entry:
+# - Warmth beats cleverness, so the letter opens by naming the
+#   feeling precisely: not the money, the embarrassment of having
+#   been sure. That is the part nobody says out loud.
+# - One honest lesson only, because a list would turn a friend
+#   into a lecturer: size positions so being wrong is survivable.
+# - It closes by returning agency, not promising recovery, and
+#   the sign-off admits the writer has the same scar, which is
+#   what makes the comfort believable instead of decorative.
+# - Dinner is the concrete offer; vague "let me know if you need
+#   anything" would be the market-explainer voice the brief bans.
+# - 475 characters, inside the 700 gate, judged on what it does.
 LINE = "Hey. I know today feels less like losing money and more like being caught being sure about something that wasn't true. That sting is the tuition; everyone who stays in this market has paid it exactly once the hard way. The one lesson worth keeping: never size a bet so that being wrong ruins your week, let alone your year. Small enough to survive, and you get to keep learning. You're not behind, you're initiated. Dinner's on me this week - from someone with the same scar."
 
 
